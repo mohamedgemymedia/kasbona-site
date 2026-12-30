@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كسبونة — دليل CPA بالعربي</title>
+<meta name="description" content="دليل عربي لشبكات CPA: العروض، أقل مبلغ سحب، طرق الدفع في مصر، وإزاي تبدأ من غير وعود كاذبة.">
+<style>
+  :root{
+    --bg:#0b1020; --bg2:#111a30; --card:#16203a; --line:#27324e;
+    --txt:#eaf0fb; --dim:#9fb0cf; --acc:#5b8cff; --acc2:#22d3a6;
+    --r:16px; --f:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;
+  }
+  html[data-theme="blocks"]{--bg:#101a2b;--bg2:#16233a;--card:#1b2b46;--line:#2c3f60;--acc:#6aa8ff;--acc2:#7ee787}
+  html[data-theme="battle"]{--bg:#0a0f0d;--bg2:#111a14;--card:#16211a;--line:#2b3a2f;--acc:#9ae66e;--acc2:#e0a458}
+  html[data-theme="racing"]{--bg:#0a0a18;--bg2:#14102b;--card:#1b1638;--line:#332a5e;--acc:#ff5fd2;--acc2:#41e0ff}
+  html[data-theme="football"]{--bg:#0b1410;--bg2:#10201a;--card:#14261f;--line:#24463a;--acc:#42d392;--acc2:#ffd166}
+  html[data-theme="anime"]{--bg:#fbf7ff;--bg2:#f3ecff;--card:#ffffff;--line:#e3d9f7;--txt:#241d33;--dim:#6b6182;--acc:#8b5cf6;--acc2:#f472b6}
+  html[data-theme="horror"]{--bg:#08080b;--bg2:#121016;--card:#17141c;--line:#2a2431;--txt:#ece8f2;--dim:#9a92a8;--acc:#c0263f;--acc2:#7c8cff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:var(--f);line-height:1.8;overflow-x:hidden}
+  a{color:var(--acc)}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+  header.top{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;gap:14px;padding:12px 18px}
+  .brand{font-weight:800;font-size:20px;letter-spacing:.3px}
+  .brand span{color:var(--acc)}
+  .top nav{margin-inline-start:auto;display:flex;gap:14px;font-size:14px;flex-wrap:wrap}
+  .top nav a{color:var(--dim);text-decoration:none}
+  .top nav a:hover{color:var(--txt)}
+  .switcher{display:flex;gap:6px;flex-wrap:wrap;padding:10px 0}
+  .switcher button{font:inherit;font-size:13px;padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--dim);cursor:pointer;transition:.2s}
+  .switcher button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+  .hero{position:relative;padding:64px 0 46px;overflow:hidden}
+  .glow{position:absolute;inset:-40% -10% auto -10%;height:520px;background:radial-gradient(circle at 30% 30%,var(--acc) 0%,transparent 45%),radial-gradient(circle at 70% 40%,var(--acc2) 0%,transparent 42%);opacity:.20;filter:blur(40px);animation:drift 18s ease-in-out infinite alternate}
+  @keyframes drift{from{transform:translate3d(-3%,-2%,0) scale(1)}to{transform:translate3d(4%,3%,0) scale(1.08)}}
+  h1{font-size:clamp(26px,4.6vw,44px);line-height:1.3;margin:0 0 14px}
+  .lead{font-size:clamp(15px,2.2vw,19px);color:var(--dim);max-width:720px;margin:0 0 24px}
+  .cta{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:12px 22px;border-radius:12px;font-weight:700;transition:.2s}
+  .cta:hover{transform:translateY(-2px)}
+  .cta.ghost{background:transparent;border:1px solid var(--line);color:var(--txt);margin-inline-start:8px}
+  section{padding:44px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(20px,3vw,28px);margin:0 0 8px}
+  .sub{color:var(--dim);margin:0 0 22px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;transition:transform .25s ease,box-shadow .25s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.28)}
+  .card h3{margin:0 0 6px;font-size:16px}
+  .card p{margin:0;color:var(--dim);font-size:14px}
+  .styles{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .style-card{border:1px solid var(--line);border-radius:var(--r);padding:18px;background:linear-gradient(160deg,var(--card),transparent)}
+  .style-card .tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--acc);margin-bottom:8px}
+  table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border-radius:var(--r);overflow:hidden}
+  th,td{padding:11px 12px;text-align:right;border-bottom:1px solid var(--line)}
+  th{background:color-mix(in srgb,var(--acc) 12%,transparent);font-weight:600}
+  tr:last-child td{border-bottom:0}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600}
+  details p{color:var(--dim);margin:8px 0 0}
+  .marquee{overflow:hidden;border-block:1px solid var(--line);background:var(--bg2)}
+  .marquee div{display:flex;gap:34px;white-space:nowrap;padding:10px 0;animation:slide 26s linear infinite;color:var(--dim);font-size:13px}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .reveal{transition:opacity .6s ease,transform .6s ease}
+  .reveal.pre{opacity:0;transform:translateY(18px)}
+  .reveal.in{opacity:1;transform:none}
+  footer{padding:30px 0 44px;color:var(--dim);font-size:13px;border-top:1px solid var(--line)}
+  .disclosure{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:18px;font-size:13px;color:var(--dim)}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">كسبونة<span>.</span></div>
+    <nav>
+      <a href="#how">إزاي بيشتغل</a>
+      <a href="#nets">الشبكات</a>
+      <a href="#styles">الستايلات</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap switcher" role="group" aria-label="تغيير الستايل">
+  <button data-theme-btn="default" aria-pressed="true">افتراضي</button>
+  <button data-theme-btn="blocks" aria-pressed="false">مكعبات</button>
+  <button data-theme-btn="battle" aria-pressed="false">باتل رويال</button>
+  <button data-theme-btn="racing" aria-pressed="false">سباقات</button>
+  <button data-theme-btn="football" aria-pressed="false">كورة</button>
+  <button data-theme-btn="anime" aria-pressed="false">أنمي</button>
+  <button data-theme-btn="horror" aria-pressed="false">رعب</button>
+</div>
+
+<div class="marquee"><div>
+  <span>التسجيل في الشبكات مجاني</span><span>•</span>
+  <span>الفلوس من الترافيك مش من الموقع</span><span>•</span>
+  <span>أقل سحب من ٢٥ دولار</span><span>•</span>
+  <span>مفيش وعود بأكواد أو هدايا</span><span>•</span>
+  <span>اقرأ شروط كل عرض قبل ما تشتغل عليه</span><span>•</span>
+  <span>التسجيل في الشبكات مجاني</span><span>•</span>
+  <span>الفلوس من الترافيك مش من الموقع</span><span>•</span>
+  <span>أقل سحب من ٢٥ دولار</span><span>•</span>
+  <span>مفيش وعود بأكواد أو هدايا</span><span>•</span>
+  <span>اقرأ شروط كل عرض قبل ما تشتغل عليه</span><span>•</span>
+</div></div>
+
+<main>
+  <div class="hero">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <h1>ابدأ من CPA بفهم واضح، مش بوعود</h1>
+      <p class="lead">CPA مش كنز مستخبي. هو إن حد يعمل إجراء — يسجّل، يجرّب، يشتري — وإنت تاخد عمولة عليه. الصفحة دي بتشرحلك الطريق كامل: العروض إيه، الشبكات مين، والسحب في مصر بيمشي إزاي.</p>
+      <a class="cta" href="#nets">شوف الشبكات المجانية</a>
+      <a class="cta ghost" href="#how">ابدأ من أول خطوة</a>
+    </div>
+  </div>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>بتاخد فلوس على إيه بالظبط</h2>
+      <p class="sub">العمولة بتتحسب على إجراء محدد مكتوب في العرض، مش على الزيارة.</p>
+      <div class="cards">
+        <div class="card reveal"><h3>CPL — ليد</h3><p>تسجيل أو بيانات مؤكدة. أرخص أنواع العروض وأسهلها في البداية.</p></div>
+        <div class="card reveal"><h3>CPI — تحميل</h3><p>تحميل تطبيق وتشغيله. مناسب لترافيك الموبايل.</p></div>
+        <div class="card reveal"><h3>CPS — بيع</h3><p>عمولة على شراء فعلي. أعلى قيمة، وأصعب تحويل.</p></div>
+        <div class="card reveal"><h3>دورك إنت</h3><p>إنت اللي بتوصّل الزائر. من غير ترافيك مفيش دخل، وده أهم سطر في الصفحة.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <h2>إزاي CPA بيشتغل</h2>
+      <p class="sub">خمس خطوات من الزائر للرصيد.</p>
+      <div class="cards">
+        <div class="card reveal"><h3>١) زائر</h3><p>بيوصل من بحث أو سوشيال أو لينك.</p></div>
+        <div class="card reveal"><h3>٢) عرض مناسب</h3><p>بتوريه حاجة تشبه اهتمامه، مش أي عرض.</p></div>
+        <div class="card reveal"><h3>٣) كليك متسجل</h3><p>بيتحوّل للشبكة، والكليك بيتسجل باسمك.</p></div>
+        <div class="card reveal"><h3>٤) إجراء</h3><p>بيكمّل الشرط: تسجيل، تأكيد، تحميل، أو شراء.</p></div>
+        <div class="card reveal"><h3>٥) تأكيد وسحب</h3><p>الليد بيتأكد بعد فترة، وبعدها يدخل رصيدك.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="nets">
+    <div class="wrap">
+      <h2>الشبكات — بالأرقام المتاحة</h2>
+      <p class="sub">كل رقم هنا منشور من الشبكة نفسها وقت الكتابة. الأرقام بتتغير، فأكّدها في لوحتك قبل ما تبني عليها.</p>
+      <table>
+        <thead><tr><th>الشبكة</th><th>التسجيل</th><th>أقل سحب</th><th>الدفع</th></tr></thead>
+        <tbody>
+          <tr><td>CPAGrip</td><td>مجاني</td><td>٥٠ دولار</td><td>Payoneer / PayPal / تحويل بنكي — Net-30</td></tr>
+          <tr><td>MyLead</td><td>مجاني</td><td>١٠٠ يورو (PayPal ١٥٠، كريبتو ٢٠٠)</td><td>تحويل بنكي / PayPal / كريبتو</td></tr>
+          <tr><td>AdCombo</td><td>مجاني</td><td>حسب وسيلة الدفع</td><td>PayPal / Payoneer / WebMoney / بنكي</td></tr>
+          <tr><td>CPAlead</td><td>مجاني</td><td>٢٥ دولار (مسار سريع)</td><td>حسب المسار</td></tr>
+        </tbody>
+      </table>
+      <div class="cards" style="margin-top:16px">
+        <div class="card reveal"><h3>السحب في مصر</h3><p>بايونير بيستقبل التحويلات، ومصر مش في قائمة السحب بالجنيه. باي بال بيحوّل للبنك برسوم. كريبتو متاح بس سعره بيتحرك.</p></div>
+        <div class="card reveal"><h3>قبل ما تسجّل</h3><p>اقرأ شروط الترافيك، اعرف الإجراء المطلوب مش بس القيمة، وابدأ بعرض واحد وترافيك واحد.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="styles">
+    <div class="wrap">
+      <h2>ست ستايلات — كل واحدة بجمهورها</h2>
+      <p class="sub">اختار من فوق، والصفحة كلها بتتغير معاك.</p>
+      <div class="styles">
+        <div class="style-card reveal"><span class="tag">مكعبات</span><h3>عروض على قد المكعبات — كل واحدة بخطوة</h3><p>ابدأ صغير، خلّص عرض واحد، وبعدها افتح اللي بعده.</p></div>
+        <div class="style-card reveal"><span class="tag">باتل رويال</span><h3>آخر واحد واقف — بس بخطة</h3><p>اختار عرض، اقرأ شروطه، ونفّذ. الباقي تفاصيل.</p></div>
+        <div class="style-card reveal"><span class="tag">سباقات</span><h3>كل عرض مسافة، وإنت اللي تحدد سرعتك</h3><p>مفيش ترتيب إجباري — بس فيه وقت بيروح.</p></div>
+        <div class="style-card reveal"><span class="tag">كورة</span><h3>العروض في الملعب — إنت اللي بتلعب</h3><p>كل عرض ماتش، والشروط هي القوانين.</p></div>
+        <div class="style-card reveal"><span class="tag">أنمي</span><h3>عروض بهدوء ولون فاتح</h3><p>اقرأ على راحتك، ومفيش ضغط.</p></div>
+        <div class="style-card reveal"><span class="tag">رعب</span><h3>عروض في الضلمة — بس الشروط مكتوبة</h3><p>اللي بيخوّف الحقيقة هو اللي مش مكتوب. هنا كله مكتوب.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>أسئلة شائعة</h2>
+      <p class="sub">الأسئلة اللي بتتكرر قبل أول دولار.</p>
+      <details><summary>محتاج فلوس عشان أبدأ؟</summary><p>التسجيل في الشبكة مجاني. بس محتاج يا وقت طويل تبني محتوى، يا ميزانية إعلانات. اللي معندوش الاتنين، بدايته أبطأ.</p></details>
+      <details><summary>ممكن أسحب وأنا في مصر؟</summary><p>أيوه، بس المسار مش نضيف: بايونير بيستقبل ومش بيحوّل بالجنيه، وباي بال بيحوّل برسوم، والكريبتو بيتحرك.</p></details>
+      <details><summary>الموقع ده بياخد عمولة مني؟</summary><p>لأ. إحنا بناخد عمولة من الشبكة لو سجّلت من لينكات الصفحة، وده مش بيزوّد أي حاجة عليك.</p></details>
+      <details><summary>أبدأ بإيه لو معنديش جمهور؟</summary><p>بمحتوى بسيط عن موضوع تعرفه، ومحتاج تصبر شهور. لو مستعجل على فلوس، CPA مش الباب.</p></details>
+      <details><summary>ليه مفيش أكواد أو هدايا هنا؟</summary><p>لأن الصفحات اللي بتوعد بأكواد بتتعامل كسبام، وبتتقفل هي والحساب. إحنا بنشرح ونعرض عروض حقيقية بشروطها.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="disclosure">
+      <strong>إفصاح:</strong> الموقع فيه لينكات لشبكات CPA. لو سجّلت من لينك منها، ممكن ناخد عمولة من الشبكة — من غير أي زيادة عليك، ومن غير ما تغيّر المقارنة. إحنا مش بنضمن أرباح، وكل رقم عن حدود السحب منشور من الشبكات وبيتغير.
+    </div>
+    <div>© <span id="yr"></span> كسبونة — دليل CPA بالعربي.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var KEY = "kasbawy_theme";
+  var root = document.documentElement;
+  var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-theme-btn]"));
+
+  function apply(theme){
+    if(theme && theme !== "default"){ root.setAttribute("data-theme", theme); }
+    else { root.removeAttribute("data-theme"); }
+    buttons.forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-theme-btn") === theme)); });
+    try{ localStorage.setItem(KEY, theme); }catch(e){}
+  }
+  buttons.forEach(function(b){
+    b.addEventListener("click", function(){ apply(b.getAttribute("data-theme-btn")); });
+  });
+  var saved = null;
+  try{ saved = localStorage.getItem(KEY); }catch(e){}
+  apply(saved || "default");
+
+  var yr = document.getElementById("yr");
+  if(yr){ yr.textContent = String(new Date().getFullYear()); }
+
+  var items = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, {threshold:.15});
+    items.forEach(function(el){ el.classList.add("pre"); io.observe(el); });
+    setTimeout(function(){ items.forEach(function(el){ el.classList.add("in"); }); }, 2500);
+  }
+})();
+</script>
+</body>
+</html>
